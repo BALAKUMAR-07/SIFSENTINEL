@@ -1,0 +1,965 @@
+[
+  {
+    "time": "2026-09-09T21:47:25",
+    "report": "worker entered the confined space without gas testing",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "lsr_matches": [
+      {
+        "rule": "Confined Space Entry",
+        "hits": [
+          "confined space",
+          "gas testing"
+        ],
+        "recommendations": [
+          "Stop entry until required controls are verified.",
+          "Perform atmospheric testing before and during entry.",
+          "Verify ventilation, attendant and rescue arrangements."
+        ]
+      }
+    ],
+    "score": 23,
+    "risk": "CRITICAL"
+  },
+  {
+    "time": "2026-09-09T22:15:56",
+    "report": "worker entered a confined space without gas testing\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "lsr_matches": [
+      {
+        "rule": "Confined Space Entry",
+        "hits": [
+          "confined space",
+          "gas testing"
+        ],
+        "recommendations": [
+          "Stop entry until required controls are verified.",
+          "Perform atmospheric testing before and during entry.",
+          "Verify ventilation, attendant and rescue arrangements."
+        ]
+      }
+    ],
+    "score": 80,
+    "risk": "HIGH",
+    "controls": [
+      "Stop entry until required controls are verified.",
+      "Perform atmospheric testing before and during entry.",
+      "Verify ventilation, attendant and rescue arrangements."
+    ]
+  },
+  {
+    "time": "2026-09-09T22:37:07",
+    "report": "An electrician worked on an energized panel without isolating the power source.\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "lsr_matches": [
+      {
+        "rule": "Energy Isolation",
+        "hits": [
+          "isolating",
+          "energized",
+          "power source"
+        ],
+        "recommendations": [
+          "Stop work and isolate the energy source.",
+          "Apply LOTO and verify zero energy.",
+          "Use qualified personnel and suitable PPE."
+        ]
+      }
+    ],
+    "score": 80,
+    "risk": "HIGH",
+    "controls": [
+      "Stop work and isolate the energy source.",
+      "Apply LOTO and verify zero energy.",
+      "Use qualified personnel and suitable PPE."
+    ]
+  },
+  {
+    "time": "2026-09-09T22:37:32",
+    "report": " a worker is playing around\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 0,
+    "lsr_matches": [],
+    "score": 20,
+    "risk": "LOW",
+    "controls": [
+      "Verify the observation against applicable site procedures.",
+      "Confirm required permits, isolations and emergency controls.",
+      "Escalate to the responsible HSE team for review."
+    ]
+  },
+  {
+    "time": "2026-09-09T22:38:00",
+    "report": "a worker entered a facility without mask\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "lsr_matches": [],
+    "score": 70,
+    "risk": "HIGH",
+    "controls": [
+      "Verify the observation against applicable site procedures.",
+      "Confirm required permits, isolations and emergency controls.",
+      "Escalate to the responsible HSE team for review."
+    ]
+  },
+  {
+    "time": "2026-09-09T22:56:40",
+    "report": "A technician began repairing the control cabinet while the source remained energized.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 0,
+    "lsr_matches": [
+      {
+        "rule": "Energy Isolation",
+        "hits": [
+          "energized"
+        ],
+        "recommendations": [
+          "Stop work and isolate the energy source.",
+          "Apply LOTO and verify zero energy.",
+          "Use qualified personnel and suitable PPE."
+        ]
+      }
+    ],
+    "score": 50,
+    "risk": "MEDIUM",
+    "controls": [
+      "Stop work and isolate the energy source.",
+      "Apply LOTO and verify zero energy.",
+      "Use qualified personnel and suitable PPE."
+    ]
+  },
+  {
+    "time": "2026-09-10T15:19:44",
+    "report": "The worker encountered an unsafe situation during routine maintenance.\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 0,
+    "ml_prediction": 0,
+    "life_saving_rule": "Unknown",
+    "hazards": [
+      "Unspecified unsafe situation during routine maintenance"
+    ],
+    "missing_controls": [
+      "No specific missing or inadequate controls are described"
+    ],
+    "evidence": [
+      "The worker encountered an unsafe situation during routine maintenance."
+    ],
+    "explanation": "The report does not provide enough detail to identify the hazard type or applicable Life-Saving Rule.",
+    "recommended_action": "Pause the maintenance work, have a competent person assess the task-specific hazards, and verify appropriate controls before resuming.",
+    "risk": "MEDIUM",
+    "score": 50
+  },
+  {
+    "time": "2026-09-10T15:45:53",
+    "report": "Several workers were standing below a crane load while it was being lifted.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 0,
+    "ml_prediction": 0,
+    "life_saving_rule": "Safe Mechanical Lifting",
+    "hazards": [],
+    "missing_controls": [],
+    "evidence": [
+      "Detected indicator: crane"
+    ],
+    "explanation": "The report contains safety indicators associated with Safe Mechanical Lifting.",
+    "recommended_action": "Stop the lift if people are in the drop zone.",
+    "risk": "MEDIUM",
+    "score": 50,
+    "semantic_detail": "UNAVAILABLE"
+  },
+  {
+    "time": "2026-09-10T18:31:34",
+    "report": "a worker entered the unit without any gas testing\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 1,
+    "life_saving_rule": "Confined Space Entry",
+    "hazards": [],
+    "missing_controls": [],
+    "evidence": [
+      "Detected indicator: gas testing, gas test"
+    ],
+    "explanation": "The report contains safety indicators associated with Confined Space Entry.",
+    "recommended_action": "Stop entry until required controls are verified.",
+    "risk": "HIGH",
+    "score": 85,
+    "semantic_detail": "UNAVAILABLE"
+  },
+  {
+    "time": "2026-09-10T18:47:20",
+    "report": "Several workers were standing below a heavy crane load while it was being lifted.\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Line of Fire",
+    "hazards": [
+      "Workers standing beneath a heavy suspended crane load \u2014 risk of struck-by or crushing injury if load drops or swings"
+    ],
+    "missing_controls": [
+      "Exclusion zone / barricade under crane load path",
+      "Signage or warnings to keep personnel clear",
+      "Supervision to enforce safe positioning",
+      "Lift plan designating safe standoff areas"
+    ],
+    "evidence": [
+      "Several workers were standing below a heavy crane load while it was being lifted"
+    ],
+    "explanation": "Workers were positioned directly in the line of fire of a suspended heavy load, exposing them to severe injury or fatality if the load drops, swings, or slips.",
+    "recommended_action": "Establish and enforce an exclusion zone beneath crane loads; ensure all personnel remain clear of suspended loads during lifting; verify lift plans include designated safe zones and are communicated to all workers.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "DETAILED",
+    "llm_available": true,
+    "llm_error": ""
+  },
+  {
+    "time": "2026-09-10T19:11:10",
+    "report": "The electrician was working on a panel that was still live, but the electrical source had not been isolated before maintenance began.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Energy Isolation",
+    "hazards": [
+      "Electric shock from contact with a live electrical panel"
+    ],
+    "missing_controls": [
+      "Electrical source isolation before maintenance"
+    ],
+    "evidence": [
+      "The panel was still live, but the electrical source had not been isolated before maintenance began."
+    ],
+    "explanation": "Maintenance was performed while electrical energy remained available, creating a risk of electric shock.",
+    "recommended_action": "Isolate and lock out the electrical energy source, verify zero energy, and only then begin maintenance.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "DETAILED",
+    "llm_available": true,
+    "llm_error": ""
+  },
+  {
+    "time": "2026-09-11T15:45:29",
+    "report": "The electrician was working on a panel that was still live, but the electrical source had not been isolated before maintenance began",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Energy Isolation",
+    "hazards": [
+      "Electric shock hazard from working on live electrical panel"
+    ],
+    "missing_controls": [
+      "Failure to isolate electrical energy source before maintenance"
+    ],
+    "evidence": [
+      "Electrician was working on a panel that was still live",
+      "Electrical source had not been isolated before maintenance began"
+    ],
+    "explanation": "The electrician performed maintenance on a live electrical panel without first isolating the energy source, violating standard electrical safety protocols.",
+    "recommended_action": "Implement mandatory energy isolation procedures (lockout/tagout) before all electrical maintenance work.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "DETAILED",
+    "llm_available": true,
+    "llm_error": ""
+  },
+  {
+    "time": "2026-09-11T17:23:29",
+    "report": "worker smoking cigar near gas chamber\n",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 0,
+    "ml_prediction": 0,
+    "life_saving_rule": "Unknown",
+    "hazards": [],
+    "missing_controls": [],
+    "evidence": [],
+    "explanation": "The report does not contain enough specific information for a detailed safety interpretation.",
+    "recommended_action": "Have a competent HSE person review the task and verify the applicable safety controls before work continues.",
+    "risk": "LOW",
+    "score": 20,
+    "semantic_level": "FALLBACK",
+    "llm_available": false,
+    "llm_error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1789171200000'}, 'limit_source': 'openrouter_free_tier_daily', 'remedy_hint': 'Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.', 'provider_name': None, 'previous_errors': [{'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}, {'code': 429, 'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day'}]}}, 'user_id': 'user_3J6Ip5kGKyWNS2NLf9qFuIVo1bE'}"
+  },
+  {
+    "time": "2026-09-11T19:38:52",
+    "report": "A toxic gas leak was observed in the process area near a pesticide storage unit. Workers were exposed to the gas and emergency response was initiated.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 1,
+    "life_saving_rule": "Toxic Gas Safety",
+    "hazards": [],
+    "missing_controls": [],
+    "evidence": [
+      "contextual high-consequence combination"
+    ],
+    "explanation": "The report contains grounded safety indicators associated with Toxic Gas Safety.",
+    "recommended_action": "Stop exposure and move personnel to a safe area.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "CURRENT / ONGOING INCIDENT",
+    "incident_type": "Major industrial chemical disaster",
+    "historical_incident": "Bhopal Gas Tragedy",
+    "historical_match_confidence": "MEDIUM",
+    "historical_severity": "Catastrophic",
+    "historical_factors": [
+      "Water contamination of methyl isocyanate storage.",
+      "Runaway exothermic chemical reaction and toxic-gas release.",
+      "Process-safety and containment deficiencies.",
+      "Safety-system and emergency-preparedness deficiencies."
+    ],
+    "consequences": [
+      "Large-scale fatalities and injuries.",
+      "Long-term health impacts and environmental consequences."
+    ],
+    "lessons_learned": [
+      "Strengthen process safety management and hazardous-chemical containment.",
+      "Maintain critical safety systems and emergency preparedness.",
+      "Improve monitoring, maintenance and escalation of abnormal process conditions."
+    ],
+    "missing_information": [],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "STRONG",
+    "confidence": 75,
+    "decision_basis": "EXPLICIT HIGH-CONSEQUENCE CONTEXT",
+    "context_hits": [
+      "contextual high-consequence combination"
+    ],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": 95,
+    "historical_risk_level": "CRITICAL",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer."
+  },
+  {
+    "time": "2026-09-11T19:48:13",
+    "report": "Worker entered a confined space without gas testing and oxygen monitoring. Hazardous atmosphere may expose workers to serious injury.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 1,
+    "life_saving_rule": "Confined Space Entry",
+    "hazards": [
+      "Potential hazardous atmosphere during confined-space entry"
+    ],
+    "missing_controls": [
+      "Atmospheric/gas testing before entry"
+    ],
+    "evidence": [
+      "confined space + without gas testing",
+      "confined space + without gas test",
+      "contextual high-consequence combination"
+    ],
+    "explanation": "The report contains grounded safety indicators associated with Confined Space Entry.",
+    "recommended_action": "Stop entry until required controls are verified.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "POTENTIAL HAZARD",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [],
+    "control_status": "MISSING / INADEQUATE",
+    "evidence_sufficiency": "STRONG",
+    "confidence": 95,
+    "decision_basis": "EXPLICIT HIGH-CONSEQUENCE CONTEXT",
+    "context_hits": [
+      "confined space + without gas testing",
+      "confined space + without gas test",
+      "contextual high-consequence combination"
+    ],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer."
+  },
+  {
+    "time": "2026-09-11T19:49:42",
+    "report": "Worker entered a confined space without gas testing and oxygen monitoring. Hazardous atmosphere may expose workers to serious injury.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 1,
+    "life_saving_rule": "Confined Space Entry",
+    "hazards": [
+      "Potential hazardous atmosphere during confined-space entry"
+    ],
+    "missing_controls": [
+      "Atmospheric/gas testing before entry"
+    ],
+    "evidence": [
+      "confined space + without gas testing",
+      "confined space + without gas test",
+      "contextual high-consequence combination"
+    ],
+    "explanation": "The report contains grounded safety indicators associated with Confined Space Entry.",
+    "recommended_action": "Stop entry until required controls are verified.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "POTENTIAL HAZARD",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [],
+    "control_status": "MISSING / INADEQUATE",
+    "evidence_sufficiency": "STRONG",
+    "confidence": 95,
+    "decision_basis": "EXPLICIT HIGH-CONSEQUENCE CONTEXT",
+    "context_hits": [
+      "confined space + without gas testing",
+      "confined space + without gas test",
+      "contextual high-consequence combination"
+    ],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer."
+  },
+  {
+    "time": "2026-09-11T22:45:29",
+    "report": "flame was reported near the gas chamber",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Hot Work Safety",
+    "hazards": [
+      "Ignition source located near a gas/flammable-gas area"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "flame + gas chamber",
+      "Observed proximity between flame/ignition source and gas-related area"
+    ],
+    "explanation": "The report contains grounded safety indicators associated with Hot Work Safety.",
+    "recommended_action": "Stop hot work if required controls are missing.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "CURRENT / ONGOING INCIDENT",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "STRONG",
+    "confidence": 85,
+    "decision_basis": "EXPLICIT HIGH-CONSEQUENCE CONTEXT",
+    "context_hits": [
+      "flame + gas chamber"
+    ],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer."
+  },
+  {
+    "time": "2026-09-11T23:03:50",
+    "report": "a worker smoking near a flammable gas container",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Hot Work Safety",
+    "hazards": [
+      "Fire / Ignition hazard identified",
+      "Hot Work hazard identified",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "FIRE / IGNITION: contextual indicators (gas, flammable)",
+      "HOT WORK: contextual indicators (flammable, gas)",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context"
+    ],
+    "explanation": "Broad natural-language screening identified: FIRE / IGNITION, HOT WORK, Potential toxic-gas/chemical exposure, Gas/chemical hazard in an occupied work context. Exact wording was not required.",
+    "recommended_action": "Collect the missing task, hazard, exposure and control details before assigning a higher risk priority.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "POTENTIAL HAZARD",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [
+      "Task/activity being performed",
+      "Specific hazard or exposure",
+      "Control measures in place",
+      "Whether workers were exposed",
+      "Ignition source/activity",
+      "Nearby flammable material or gas",
+      "Fire-control status"
+    ],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "LIMITED",
+    "confidence": 94,
+    "decision_basis": "MULTI-SIGNAL HIGH-CONSEQUENCE HAZARD",
+    "context_hits": [],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "FIRE / IGNITION",
+      "HOT WORK",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context"
+    ],
+    "hazard_signal_score": 13,
+    "hazard_signal_evidence": [
+      "FIRE / IGNITION: contextual indicators (gas, flammable)",
+      "HOT WORK: contextual indicators (flammable, gas)",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context"
+    ],
+    "natural_language_screening": "ENHANCED / BROAD INPUT / FINAL"
+  },
+  {
+    "time": "2026-09-11T23:11:07",
+    "report": "Something wrong with an electrical panel while workers were nearby.",
+    "location": "Workshop",
+    "lat": 11.0192,
+    "lon": 76.959,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Energy Isolation",
+    "hazards": [
+      "Potential exposure to energized electrical energy"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "Observed wording: electrical panel"
+    ],
+    "explanation": "The report is too limited to establish a specific hazard, exposure or failed control.",
+    "recommended_action": "Stop work and isolate the energy source.",
+    "risk": "HIGH",
+    "score": 85,
+    "semantic_level": "FALLBACK",
+    "incident_status": "CURRENT / ONGOING INCIDENT",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [
+      "Task/activity being performed",
+      "Specific hazard or exposure",
+      "Control measures in place",
+      "Whether workers were exposed"
+    ],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 82,
+    "decision_basis": "BROAD NATURAL-LANGUAGE SAFETY SCREEN",
+    "context_hits": [],
+    "risk_score_hint": 85,
+    "risk_level_hint": "HIGH",
+    "current_risk_score": 85,
+    "current_risk_level": "HIGH",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "ELECTRICAL ENERGY"
+    ],
+    "hazard_signal_score": 6,
+    "hazard_signal_evidence": [
+      "Observed wording: electrical panel"
+    ],
+    "natural_language_screening": "ENHANCED / BROAD INPUT / FINAL"
+  },
+  {
+    "time": "2026-09-11T23:11:57",
+    "report": "Workers noticed a strong gas smell in the process area.",
+    "location": "Workshop",
+    "lat": 11.0192,
+    "lon": 76.959,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Toxic Gas Safety",
+    "hazards": [
+      "Toxic Gas / Chemical hazard identified",
+      "Process / Hydrocarbon Release hazard identified",
+      "Hot Work hazard identified",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context",
+      "Possible toxic-gas or hazardous-chemical exposure"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "TOXIC GAS / CHEMICAL: contextual indicators (gas, process)",
+      "PROCESS / HYDROCARBON RELEASE: contextual indicators (process, gas)",
+      "HOT WORK: contextual indicators (gas, process)",
+      "Potential toxic-gas/chemical exposure",
+      "Gas/chemical hazard in an occupied work context",
+      "Observed wording: gas smell",
+      "Observed wording: strong gas smell"
+    ],
+    "explanation": "Broad natural-language screening identified: TOXIC GAS / CHEMICAL, PROCESS / HYDROCARBON RELEASE, HOT WORK, Potential toxic-gas/chemical exposure, Gas/chemical hazard in an occupied work context. Exact wording was not required.",
+    "recommended_action": "Collect the missing task, hazard, exposure and control details before assigning a higher risk priority.",
+    "risk": "HIGH",
+    "score": 75,
+    "semantic_level": "FALLBACK",
+    "incident_status": "CURRENT / ONGOING INCIDENT",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [
+      "Task/activity being performed",
+      "Specific hazard or exposure",
+      "Control measures in place",
+      "Whether workers were exposed",
+      "Ignition source/activity",
+      "Nearby flammable material or gas",
+      "Fire-control status",
+      "Gas/chemical identity",
+      "Measured concentration",
+      "Exposure duration and ventilation status"
+    ],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 94,
+    "decision_basis": "BROAD NATURAL-LANGUAGE SAFETY SCREEN",
+    "context_hits": [],
+    "risk_score_hint": 75,
+    "risk_level_hint": "HIGH",
+    "current_risk_score": 75,
+    "current_risk_level": "HIGH",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "TOXIC GAS / CHEMICAL"
+    ],
+    "hazard_signal_score": 5,
+    "hazard_signal_evidence": [
+      "Observed wording: gas smell",
+      "Observed wording: strong gas smell"
+    ],
+    "natural_language_screening": "ENHANCED / BROAD INPUT / FINAL"
+  },
+  {
+    "time": "2026-09-11T23:12:31",
+    "report": "A worker was very close to moving machinery during maintenance.",
+    "location": "Workshop",
+    "lat": 11.0192,
+    "lon": 76.959,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Line of Fire",
+    "hazards": [
+      "Line Of Fire / Moving Energy hazard identified",
+      "Machinery / Guarding hazard identified",
+      "Potential contact with moving machinery"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "LINE OF FIRE / MOVING ENERGY: contextual indicators (worker, moving)",
+      "MACHINERY / GUARDING: contextual indicators (machine, machinery)",
+      "Observed wording: moving machinery"
+    ],
+    "explanation": "Broad natural-language screening identified: LINE OF FIRE / MOVING ENERGY, MACHINERY / GUARDING. Exact wording was not required.",
+    "recommended_action": "Collect the missing task, hazard, exposure and control details before assigning a higher risk priority.",
+    "risk": "HIGH",
+    "score": 85,
+    "semantic_level": "FALLBACK",
+    "incident_status": "CURRENT / ONGOING INCIDENT",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [
+      "Task/activity being performed",
+      "Specific hazard or exposure",
+      "Control measures in place",
+      "Whether workers were exposed"
+    ],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 82,
+    "decision_basis": "BROAD NATURAL-LANGUAGE SAFETY SCREEN",
+    "context_hits": [],
+    "risk_score_hint": 85,
+    "risk_level_hint": "HIGH",
+    "current_risk_score": 85,
+    "current_risk_level": "HIGH",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "MECHANICAL / MOVING EQUIPMENT"
+    ],
+    "hazard_signal_score": 6,
+    "hazard_signal_evidence": [
+      "Observed wording: moving machinery"
+    ],
+    "natural_language_screening": "ENHANCED / BROAD INPUT / FINAL"
+  },
+  {
+    "time": "2026-09-11T23:13:23",
+    "report": "A reactor experienced an uncontrolled power event followed by an explosion and radioactive release.",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Unknown",
+    "hazards": [
+      "High-consequence process-safety event or hazardous energy release",
+      "Potential high-consequence nuclear/radiological hazard"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "Observed/reported hazardous event in the submitted narrative",
+      "Observed wording: radioactive",
+      "Observed wording: reactor"
+    ],
+    "explanation": "Historical incident intelligence matched the report to Chernobyl Disaster. Historical severity and lessons are shown separately from current operational risk.",
+    "recommended_action": "Secure the affected area, follow the site emergency plan and escalate to the designated emergency/HSE response team.",
+    "risk": "CRITICAL",
+    "score": 95,
+    "semantic_level": "FALLBACK",
+    "incident_status": "ACTUAL INCIDENT \u2014 ALREADY OCCURRED",
+    "incident_type": "Nuclear power plant accident",
+    "historical_incident": "Chernobyl Disaster",
+    "historical_match_confidence": "MEDIUM",
+    "historical_severity": "Catastrophic",
+    "historical_factors": [
+      "Unstable reactor operating conditions during a test.",
+      "Reactor design and operating-control vulnerabilities.",
+      "Inadequate safety management and emergency response."
+    ],
+    "consequences": [
+      "Immediate fatalities and radiation exposure.",
+      "Large-scale radioactive contamination and long-term health/environmental impacts."
+    ],
+    "lessons_learned": [
+      "Strengthen reactor safety systems, operating discipline and emergency response.",
+      "Use independent safety oversight and a robust safety culture."
+    ],
+    "missing_information": [],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 94,
+    "decision_basis": "HIGH-CONSEQUENCE EVENT + HISTORICAL CONTEXT",
+    "context_hits": [],
+    "risk_score_hint": 95,
+    "risk_level_hint": "CRITICAL",
+    "current_risk_score": 95,
+    "current_risk_level": "CRITICAL",
+    "historical_risk_score": 95,
+    "historical_risk_level": "CRITICAL",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "RADIATION / NUCLEAR",
+      "PROCESS / HYDROCARBON RELEASE"
+    ],
+    "hazard_signal_score": 15,
+    "hazard_signal_evidence": [
+      "RADIATION / NUCLEAR: radioactive release",
+      "Direct explosion observation",
+      "Direct high-consequence event observation"
+    ],
+    "natural_language_screening": "ENHANCED / BROAD INPUT / FINAL"
+  },
+  {
+    "time": "2026-09-11T23:35:13",
+    "report": "a worker is working at very high heights with less amount of saftey gears",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Working at Height",
+    "hazards": [
+      "Working At Height hazard identified",
+      "Fall-from-height exposure",
+      "Potential fall-from-height exposure"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "Observed/reported hazardous event in the submitted narrative",
+      "WORKING AT HEIGHT: contextual indicators (height, high)",
+      "Fall-from-height exposure",
+      "Observed wording: height"
+    ],
+    "explanation": "Broad natural-language screening identified: WORKING AT HEIGHT, Fall-from-height exposure. Exact wording was not required.",
+    "recommended_action": "Stop or secure the affected activity and have a competent HSE team verify controls before continuation.",
+    "risk": "MEDIUM",
+    "score": 60,
+    "semantic_level": "FALLBACK",
+    "incident_status": "POTENTIAL HAZARD",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 88,
+    "decision_basis": "ML SIGNAL + LIMITED GROUNDED EVIDENCE",
+    "context_hits": [],
+    "risk_score_hint": 60,
+    "risk_level_hint": "MEDIUM",
+    "current_risk_score": 60,
+    "current_risk_level": "MEDIUM",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [],
+    "hazard_signal_score": 0,
+    "hazard_signal_evidence": [],
+    "natural_language_screening": "V5 / BROAD CONCEPT + CONTEXT + NEGATION + CONTROL REASONING"
+  },
+  {
+    "time": "2026-09-12T00:36:36",
+    "report": "a worker spilled water on an electrical machine ",
+    "location": "Unit A - Tank Farm",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "sif_prediction": 1,
+    "ml_prediction": 0,
+    "life_saving_rule": "Energy Isolation",
+    "hazards": [
+      "Electrical Energy hazard identified",
+      "Slip / Spill hazard identified"
+    ],
+    "missing_controls": [],
+    "evidence": [
+      "Observed/reported hazardous event in the submitted narrative",
+      "ELECTRICAL ENERGY: contextual indicators (electrical, electric)",
+      "Potential spill/loss-of-containment observation",
+      "Observed wording: spill",
+      "Electrical energy wording is linked to people or maintenance activity."
+    ],
+    "explanation": "Natural-language safety reasoning identified SLIP / SPILL from the report wording and its context.",
+    "recommended_action": "Have a competent HSE person review the task and verify the applicable safety controls before work continues.",
+    "risk": "HIGH",
+    "score": 85,
+    "semantic_level": "FALLBACK",
+    "incident_status": "POTENTIAL HAZARD",
+    "incident_type": "Unknown",
+    "historical_incident": "No reliable match",
+    "historical_match_confidence": "NONE",
+    "historical_severity": "Not established",
+    "historical_factors": [],
+    "consequences": [],
+    "lessons_learned": [],
+    "missing_information": [
+      "Energy source/voltage",
+      "Isolation/LOTO status",
+      "Worker distance/exposure"
+    ],
+    "control_status": "NOT ESTABLISHED",
+    "evidence_sufficiency": "MODERATE / GROUNDED",
+    "confidence": 88,
+    "decision_basis": "BROAD NATURAL-LANGUAGE HAZARD SCREEN",
+    "context_hits": [],
+    "risk_score_hint": 85,
+    "risk_level_hint": "HIGH",
+    "current_risk_score": 85,
+    "current_risk_level": "HIGH",
+    "historical_risk_score": null,
+    "historical_risk_level": "NOT ESTABLISHED",
+    "llm_available": false,
+    "llm_error": "Optional semantic LLM quota/rate limit reached on OpenRouter. Deterministic safety intelligence remains active. Set OPENROUTER_MODEL to another model or use a funded OpenRouter key to re-enable the semantic layer.",
+    "hazard_families": [
+      "SLIP / SPILL"
+    ],
+    "hazard_signal_score": 7,
+    "hazard_signal_evidence": [
+      "Observed wording: spill",
+      "Electrical energy wording is linked to people or maintenance activity."
+    ],
+    "natural_language_screening": "V5 / BROAD CONCEPT + CONTEXT + NEGATION + CONTROL REASONING"
+  }
+]
