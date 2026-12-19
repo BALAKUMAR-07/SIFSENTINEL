@@ -4,7 +4,7 @@ SIF Sentinel AI is an AI-powered industrial safety monitoring system that uses N
 Detection of Serious Injury and Fatality (SIF) precursors using Artificial Intelligence and Natural Language Processing.
 
 1. Project overview
-2. 
+ 
 SIF Sentinel AI is an AI-powered industrial safety monitoring and risk assessment system designed to identify dangerous workplace conditions before they lead to serious injuries or fatalities.
 
 In industries such as oil and gas, manufacturing, construction and chemical processing, workers regularly encounter hazardous situations. Some hazards may not immediately cause an accident, but they can develop into serious incidents if they are not identified and controlled.
